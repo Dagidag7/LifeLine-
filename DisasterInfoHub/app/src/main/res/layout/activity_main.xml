@@ -1,0 +1,143 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/gradient_background"
+    android:padding="20dp">
+
+    <!-- App Title with Enhanced Styling -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="32dp"
+        android:gravity="center">
+        
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="LifeLine+"
+            android:textSize="36sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_primary"
+            android:letterSpacing="0.05"/>
+            
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Your Safety Companion"
+            android:textSize="14sp"
+            android:textColor="@color/text_secondary"
+            android:layout_marginTop="4dp"
+            android:alpha="0.8"/>
+    </LinearLayout>
+
+    <!-- Grid with Better Spacing -->
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:alignmentMode="alignMargins"
+        android:columnCount="2"
+        android:rowCount="2"
+        android:padding="4dp"
+        android:rowOrderPreserved="false"
+        android:useDefaultMargins="false">
+
+        <!-- Disaster Guide -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnDisasterGuide"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:layout_margin="12dp"
+            android:background="@drawable/button_pressed"
+            android:text="Disaster Guide"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#0E090A"
+            android:gravity="center"
+            android:elevation="8dp"
+            android:stateListAnimator="@null"
+            app:icon="@drawable/ic_disaster"
+            app:iconGravity="textTop"
+            app:iconPadding="12dp"
+            app:iconSize="48dp"
+            app:iconTint="#E3152D"
+            app:cornerRadius="24dp"/>
+
+        <!-- First Aid -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnFirstAid"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:layout_margin="12dp"
+            android:background="@drawable/button_pressed"
+            android:text="First Aid"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#0E090A"
+            android:gravity="center"
+            android:elevation="8dp"
+            android:stateListAnimator="@null"
+            app:icon="@drawable/ic_first_aid"
+            app:iconGravity="textTop"
+            app:iconPadding="12dp"
+            app:iconSize="48dp"
+            app:iconTint="#E3152D"
+            app:cornerRadius="24dp"/>
+
+        <!-- Nearby Help -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnNearbyHelp"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:layout_margin="12dp"
+            android:background="@drawable/button_pressed"
+            android:text="Nearby Helper"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#0E090A"
+            android:gravity="center"
+            android:elevation="8dp"
+            android:stateListAnimator="@null"
+            app:icon="@drawable/ic_location"
+            app:iconGravity="textTop"
+            app:iconPadding="12dp"
+            app:iconSize="48dp"
+            app:iconTint="#E3152D"
+            app:cornerRadius="24dp"/>
+
+        <!-- Emergency Contacts -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnEmergencyContacts"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:layout_margin="12dp"
+            android:background="@drawable/button_pressed"
+            android:text="Emergency Contacts"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#0E090A"
+            android:gravity="center"
+            android:elevation="8dp"
+            android:stateListAnimator="@null"
+            app:icon="@drawable/ic_call"
+            app:iconGravity="textTop"
+            app:iconPadding="12dp"
+            app:iconSize="48dp"
+            app:iconTint="#E3152D"
+            app:cornerRadius="24dp"/>
+    </GridLayout>
+
+</LinearLayout>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="purple_200">#BB86FC</color>
+    <color name="purple_500">#6200EE</color>
+    
+    <!-- Enhanced Color Palette -->
+    <color name="primary_purple">#D7C7FF</color>
+    <color name="primary_purple_dark">#C5B5E8</color>
+    <color name="accent_purple">#BB86FC</color>
+    <color name="background_dark">#121212</color>
+    <color name="background_card">#1E1E1E</color>
+    <color name="background_card_dark">#2A1B3D</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#D0C4FF</color>
+    <color name="text_hint">#AAAAAA</color>
+    <color name="divider">#2A2A2A</color>
+    <color name="shadow_color">#40000000</color>
+</resources>

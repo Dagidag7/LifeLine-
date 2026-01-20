@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/gradient_background"
+    android:padding="20dp"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Enhanced Page Title -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginBottom="32dp"
+            android:gravity="center">
+            
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="First Aid"
+                android:textSize="32sp"
+                android:textStyle="bold"
+                android:textColor="@color/text_primary"
+                android:letterSpacing="0.02"/>
+                
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Essential medical assistance"
+                android:textSize="14sp"
+                android:textColor="@color/text_secondary"
+                android:layout_marginTop="6dp"
+                android:alpha="0.8"/>
+        </LinearLayout>
+
+        <!-- GRID STARTS HERE -->
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="2"
+            android:rowCount="4"
+            android:alignmentMode="alignMargins"
+            android:useDefaultMargins="false">
+
+            <Button
+                android:id="@+id/btnBleeding"
+                android:layout_width="0dp"
+                android:layout_height="160dp"
+                android:text="Bleeding"
+                android:layout_columnWeight="1"
+                android:layout_margin="8dp"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:textColor="#0E090A"
+                android:background="@drawable/button_pressed"
+                android:elevation="6dp"
+                android:stateListAnimator="@null"/>
+
+            <Button
+                android:id="@+id/btnBurns"
+                android:layout_width="0dp"
+                android:layout_height="160dp"
+                android:text="Burns"
+                android:layout_columnWeight="1"
+                android:layout_margin="8dp"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:textColor="#0E090A"
+                android:background="@drawable/button_pressed"
+                android:elevation="6dp"
+                android:stateListAnimator="@null"/>
+
+            <Button
+                android:id="@+id/btnFracture"
+                android:layout_width="0dp"
+                android:layout_height="160dp"
+                android:text="Fracture"
+                android:layout_columnWeight="1"
+                android:layout_margin="8dp"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:textColor="#0E090A"
+                android:background="@drawable/button_pressed"
+                android:elevation="6dp"
+                android:stateListAnimator="@null"/>
+
+            <Button
+                android:id="@+id/btnCPR"
+                android:layout_width="0dp"
+                android:layout_height="160dp"
+                android:text="CPR (Basic)"
+                android:layout_columnWeight="1"
+                android:layout_margin="8dp"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:textColor="#0E090A"
+                android:background="@drawable/button_pressed"
+                android:elevation="6dp"
+                android:stateListAnimator="@null"/>
+
+            <Button
+                android:id="@+id/btnFainting"
+                android:layout_width="0dp"
+                android:layout_height="160dp"
+                android:text="Fainting"
+                android:layout_columnWeight="1"
+                android:layout_margin="8dp"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:textColor="#0E090A"
+                android:background="@drawable/button_pressed"
+                android:elevation="6dp"
+                android:stateListAnimator="@null"/>
+
+            <Button
+                android:id="@+id/btnChoking"
+                android:layout_width="0dp"
+                android:layout_height="160dp"
+                android:text="Choking"
+                android:layout_columnWeight="1"
+                android:layout_margin="8dp"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:textColor="#0E090A"
+                android:background="@drawable/button_pressed"
+                android:elevation="6dp"
+                android:stateListAnimator="@null"/>
+
+            <Button
+                android:id="@+id/btnElectricShock"
+                android:layout_width="0dp"
+                android:layout_height="160dp"
+                android:text="Electric Shock"
+                android:layout_columnWeight="1"
+                android:layout_margin="8dp"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:textColor="#0E090A"
+                android:background="@drawable/button_pressed"
+                android:elevation="6dp"
+                android:stateListAnimator="@null"/>
+
+            <Button
+                android:id="@+id/btnSnakeBite"
+                android:layout_width="0dp"
+                android:layout_height="160dp"
+                android:text="Snake Bite"
+                android:layout_columnWeight="1"
+                android:layout_margin="8dp"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:textColor="#0E090A"
+                android:background="@drawable/button_pressed"
+                android:elevation="6dp"
+                android:stateListAnimator="@null"/>
+
+        </GridLayout>
+        <!-- GRID ENDS HERE -->
+
+    </LinearLayout>
+</ScrollView>
